@@ -36,6 +36,6 @@ Sometimes it can happen that someone becomes hard to read a brochure and then th
 In it, you have the value of hiring people while caring for all creative aspects of your brochure creation process.
 If your budget is good and you can hire a professional photographer, writer, and graphic designer. So working with all the experts, you will get very impressive results. Experts say that with good planning and research your brochure will promote and communicate your services and messages. In this way, your message of good photography and design is executed smoothly and accurately.
 
-### ### ### **6. Finally, cast a wide net**
+### **6. Finally, cast a wide net**
 
 To ensure that you distribute your brochures maximum in all the right places. Try to make good connections with all places like open houses and signage, cities and various businesses. You can present your brochures in front of every single possibility. Every buyer can provide you an opportunity to generate leads.
